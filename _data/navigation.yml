@@ -10,7 +10,7 @@ main:
     url: "/#-publications"
 
   - title: "Project Experiences"
-    url: "/#-project-experiences"
+    url: "/#project-experiences"
 
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
@@ -22,9 +22,9 @@ main:
     url: "/#-internships"
 
   - title: "Skills"
-    url: "/#-skills"
+    url: "/#skills"
 
   - title: "Hobbies"
-    url: "/#-hobbies"
+    url: "/#hobbies"
 
 

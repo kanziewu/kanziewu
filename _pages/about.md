@@ -41,6 +41,7 @@ My research interests include: Intelligent Transportation Systems (ITS), Autonom
 
 - ![CISC](https://img.shields.io/badge/CISC-2022-006010) [A Training Model of Wargaming Based on Imitation Learning and Deep Reinforcement Learning](https://link.springer.com/chapter/10.1007/978-981-19-6203-5_78), Kangyu Wu, Mingyu Liu, Peng Cui, Ya Zhang, **CISC 2022**
 
+<span id='project-experiences'></span>
 # 🛠️ Project Experiences
 - *2024.06 - 2025.12*: &nbsp;Perception and Decision-Making in Secure Traffic Control Systems Based on LLMs and Graph Neural Networks.
 - *2022.11 - 2023.06*: &nbsp;Research on Trajectory Prediction and Intelligent Game Adversarial Algorithms Combining Rules and Neural Networks.
@@ -62,11 +63,13 @@ My research interests include: Intelligent Transportation Systems (ITS), Autonom
 - *2025.05 - 2025.09*, Tencent, Beijing (GMV+2.03%).
 - *2024.12 - 2025.04*, Xiaomi, Nanjing.
 
+<span id='skills'></span>
 # 🧠 Skills
 - **Programming:** Python (PyTorch/TensorFlow), Java (Spring/SpringBoot), C/C++, Matlab, SQL...
 - **Algorithms:** Transformer, Graph Neural Networks, Two-Tower Model, LLM Fine-tuning, Deep RL...
 - **Tools:** Git, Docker, Linux, LaTeX, Photoshop, Premiere Pro...
 - **Languages:** Chinese, English
 
+<span id='hobbies'></span>
 # 🏋️ Hobbies
 - Basketball (NBA/CBA), Gaming (Hearthstone/Steam Games), Fitness, Movies.
