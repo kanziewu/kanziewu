@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Kanzie Wu"
-description              : "kanziewu's profile."
+title                    : "Kangyu Wu"
+description              :
 repository               : "kanziewu.github.io"
 #google_scholar_stats_use_cdn : true
 google_scholar_stats_use_cdn : false
@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Kanzie Wu"
+  name             : "Kangyu Wu"
   avatar           : "images/1.jpg"
   bio              : "Southeast University"
   location         : "Nanjing, China"

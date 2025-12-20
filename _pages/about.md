@@ -17,8 +17,10 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi everyone, I am Kanzie Wu, a Master’s student at the School of Automation, Southeast University, where I expect to receive my M.Eng. degree in June 2026. I previously earned my B.Eng. from the same institution in 2023. 
+Hi everyone, I am Kangyu Wu, a Master’s student at the School of Automation, Southeast University, where I expect to receive my M.Eng. degree in June 2026. I previously earned my B.Eng. from the same institution in 2023. 
+
 My research journey began with a focus on intelligent game theory and wargaming (pre-2024), before pivoting to Intelligent Transportation Systems (ITS) and Autonomous Driving. My current expertise includes trajectory prediction, Vehicle-to-Everything (V2X), LLM-assisted driving, and intelligent traffic signal control. In late 2024, I expanded my horizons into Recommendation Systems, gaining industry experience through Search and Advertising internships at Xiaomi and Tencent. I am slated to join ByteDance in July 2026 as an Advertising Algorithm Engineer.
+
 My research interests include: Intelligent Transportation Systems (ITS), Autonomous Driving, Recommendation Systems, and Large Language Models (LLMs).
 
 
@@ -28,7 +30,7 @@ My research interests include: Intelligent Transportation Systems (ITS), Autonom
 - *2025.05*: &nbsp;Started an internship at Tencent (Beijing).
 - *2024.12*: &nbsp;Started an internship at Xiaomi (Nanjing).
 - *2023.11*: &nbsp;🎉🎉 A paper was accepted by the 2023 Frontier Forum on Command and Control Technology.
-- *2023.06*: &nbsp;Earned a Bachelor of Engineering from Southeast University. 
+- *2023.06*: &nbsp;B.Eng. in Automation, Southeast University (Graduated).
 - *2022.12*: &nbsp;🎉🎉 My first academic paper was accepted by CISC 2022 and honored with the Best Paper Award.
 - *2019.09*: &nbsp;I was admitted to the School of Automation at Southeast University, majoring in Automation. 
 - *2019.06*: &nbsp;I graduated from Hangzhou No. 4 High School. 
@@ -40,7 +42,7 @@ My research interests include: Intelligent Transportation Systems (ITS), Autonom
 - ![CISC](https://img.shields.io/badge/CISC-2022-006010) [A Training Model of Wargaming Based on Imitation Learning and Deep Reinforcement Learning](https://link.springer.com/chapter/10.1007/978-981-19-6203-5_78), Kangyu Wu, Mingyu Liu, Peng Cui, Ya Zhang, **CISC 2022**
 
 # 🛠️ Project Experience
-- *2022.11 - 2023.06*: &nbsp;Perception and Decision-Making in Secure Traffic Control Systems Based on LLMs and Graph Neural Networks.
+- *2024.06 - 2025.12*: &nbsp;Perception and Decision-Making in Secure Traffic Control Systems Based on LLMs and Graph Neural Networks.
 - *2022.11 - 2023.06*: &nbsp;Research on Trajectory Prediction and Intelligent Game Adversarial Algorithms Combining Rules and Neural Networks.
 - *2022.04 - 2022.07*: &nbsp;Ziyue: Campus Sports Information System of Southeast University.
 
@@ -61,10 +63,10 @@ My research interests include: Intelligent Transportation Systems (ITS), Autonom
 - *2024.12 - 2025.04*, Xiaomi, Nanjing.
 
 # 🧠 Skills
-- **Programming:** Python (PyTorch/TensorFlow), Java, C/C++, SQL...
+- **Programming:** Python (PyTorch/TensorFlow), Java (Spring/SpringBoot), C/C++, Matlab, SQL...
 - **Algorithms:** Transformer, Graph Neural Networks, Two-Tower Model, LLM Fine-tuning, Deep RL...
 - **Tools:** Git, Docker, Linux, LaTeX, Photoshop, Premiere Pro...
 - **Languages:** Chinese, English
 
 # 🏋️ Hobbies
-- Basketball(NBA/CBA), Gaming(Hearthstone/Steam Games), Fitness, Movies.
+- Basketball (NBA/CBA), Gaming (Hearthstone/Steam Games), Fitness, Movies.
