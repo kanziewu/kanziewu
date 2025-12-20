@@ -17,18 +17,18 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi everyone, I am Kangyu Wu, a Master’s student at the School of Automation, Southeast University, where I expect to receive my M.Eng. degree in June 2026. I previously earned my B.Eng. from the same institution in 2023. 
+Hi everyone, I am Kangyu Wu, a Master’s student at the School of Automation, Southeast University (东南大学自动化学院), where I expect to receive my M.Eng. degree in June 2026. I previously earned my B.Eng. from the same institution in 2023. 
 
-My research journey began with a focus on intelligent game theory and wargaming (pre-2024), before pivoting to Intelligent Transportation Systems (ITS) and Autonomous Driving. My current expertise includes trajectory prediction, Vehicle-to-Everything (V2X), LLM-assisted driving, and intelligent traffic signal control. In late 2024, I expanded my horizons into Recommendation Systems, gaining industry experience through Search and Advertising internships at Xiaomi and Tencent. I am slated to join ByteDance in July 2026 as an Advertising Algorithm Engineer.
+My research journey began with a focus on intelligent game theory and wargaming (pre-2024), before pivoting to Intelligent Transportation Systems (ITS) and Autonomous Driving. My current expertise includes trajectory prediction, Vehicle-to-Everything (V2X), LLM-assisted driving, and intelligent traffic signal control. In late 2024, I expanded my horizons into Recommendation Systems, gaining industry experience through Search and Advertising internships at Xiaomi (小米) and Tencent (腾讯). I am slated to join ByteDance (字节跳动) in July 2026 as an Advertising Algorithm Engineer.
 
 My research interests include: Intelligent Transportation Systems (ITS), Autonomous Driving, Recommendation Systems, and Large Language Models (LLMs).
 
 
 # 🔥 News
-- *2025.09*: &nbsp;🎉🎉 Secured a full-time offer from ByteDance (Hangzhou).
-- *2025.06*: &nbsp;🎉🎉 A paper was accepted by IROS 2025.
-- *2025.05*: &nbsp;Started an internship at Tencent (Beijing).
-- *2024.12*: &nbsp;Started an internship at Xiaomi (Nanjing).
+- *2025.09*: &nbsp;🎉🎉 Secured a full-time offer from <img src="https://img.shields.io/badge/-ByteDance-white?style=social&logo=bytedance" height="20px"> (Hangzhou).
+- *2025.06*: &nbsp;🎉🎉 A paper was accepted by  **IROS 2025**.
+- *2025.05*: &nbsp;Started an internship at <img src="https://img.shields.io/badge/-Tencent-white?style=social&logo=QQ" height="20px"> (Beijing).
+- *2024.12*: &nbsp;Started an internship at <img src="https://img.shields.io/badge/-Xiaomi-white?style=social&logo=xiaomi" height="20px"> (Nanjing).
 - *2023.11*: &nbsp;🎉🎉 A paper was accepted by the 2023 Frontier Forum on Command and Control Technology.
 - *2023.06*: &nbsp;B.Eng. in Automation, Southeast University (Graduated).
 - *2022.12*: &nbsp;🎉🎉 My first academic paper was accepted by CISC 2022 and honored with the Best Paper Award.
