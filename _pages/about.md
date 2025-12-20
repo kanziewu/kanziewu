@@ -17,49 +17,54 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi everyone, I am Kanzie Wu, a student in Nanjing University of Science and Technology.
-jaskldj大苏打实打实角度看；啊升级到了按时间大数据的打算阿斯顿阿斯顿昂是阿斯顿as的as的
-as 发士大夫士大夫
-
-啊实打实的阿斯顿阿斯顿
-阿斯顿阿斯顿
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
-
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+Hi everyone, I am Kanzie Wu, a Master’s student at the School of Automation, Southeast University, where I expect to receive my M.Eng. degree in June 2026. I previously earned my B.Eng. from the same institution in 2023. 
+My research journey began with a focus on intelligent game theory and wargaming (pre-2024), before pivoting to Intelligent Transportation Systems (ITS) and Autonomous Driving. My current expertise includes trajectory prediction, Vehicle-to-Everything (V2X), LLM-assisted driving, and intelligent traffic signal control. In late 2024, I expanded my horizons into Recommendation Systems, gaining industry experience through Search and Advertising internships at Xiaomi and Tencent. I am slated to join ByteDance in July 2026 as an Advertising Algorithm Engineer.
+My research interests include: Intelligent Transportation Systems (ITS), Autonomous Driving, Recommendation Systems, and Large Language Models (LLMs).
 
 
 # 🔥 News
-- *2025.12*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2025.09*: &nbsp;🎉🎉 Secured a full-time offer from ByteDance (Hangzhou).
+- *2025.06*: &nbsp;🎉🎉 A paper was accepted by IROS 2025.
+- *2025.05*: &nbsp;Started an internship at Tencent (Beijing).
+- *2024.12*: &nbsp;Started an internship at Xiaomi (Nanjing).
+- *2023.11*: &nbsp;🎉🎉 A paper was accepted by the 2023 Frontier Forum on Command and Control Technology.
+- *2023.06*: &nbsp;Earned a Bachelor of Engineering from Southeast University. 
+- *2022.12*: &nbsp;🎉🎉 My first academic paper was accepted by CISC 2022 and honored with the Best Paper Award.
+- *2019.09*: &nbsp;I was admitted to the School of Automation at Southeast University, majoring in Automation. 
+- *2019.06*: &nbsp;I graduated from Hangzhou No. 4 High School. 
 
-# 📝 Publications 
+# 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+- ![IROS](https://img.shields.io/badge/IROS-2025-002060) [CoPAD : Multi-source Trajectory Fusion and Cooperative Trajectory Prediction with Anchor-oriented Decoder in V2X Scenarios](https://arxiv.org/abs/2509.15984), Kangyu Wu, Jiaqi Qiao, Ya Zhang, **IROS 2025**
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+- ![CISC](https://img.shields.io/badge/CISC-2022-006010) [A Training Model of Wargaming Based on Imitation Learning and Deep Reinforcement Learning](https://link.springer.com/chapter/10.1007/978-981-19-6203-5_78), Kangyu Wu, Mingyu Liu, Peng Cui, Ya Zhang, **CISC 2022**
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
-
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
-
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+# 🛠️ Project Experience
+- *2022.11 - 2023.06*: &nbsp;Perception and Decision-Making in Secure Traffic Control Systems Based on LLMs and Graph Neural Networks.
+- *2022.11 - 2023.06*: &nbsp;Research on Trajectory Prediction and Intelligent Game Adversarial Algorithms Combining Rules and Neural Networks.
+- *2022.04 - 2022.07*: &nbsp;Ziyue: Campus Sports Information System of Southeast University.
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2023.09*: &nbsp;First-Class Academic Scholarship, Southeast University.
+- *2022.12*: &nbsp;Outstanding Paper Award, CISC 2022.
+- *2022.07*: &nbsp;Second Prize in the Chinese Collegiate Computing Competition (4C).
+- *2022.04*: &nbsp;Yunshi Technology Scholarship.
+- *2021.11*: &nbsp;Second Place in the Jiangsu Robocup Competition. 
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+- *2023.09 - 2026.06 (now)*, Master's Student, School of Automation, Southeast University, Nanjing.
+- *2019.09 - 2023.06*, Undergraduate, School of Automation, Southeast University, Nanjing.
+- *2016.09 - 2019.06*, Hangzhou No.4 High School, Hangzhou.
 
 # 💻 Internships
-- *2024.12 - 2025.04*, Xiaomi, China.
+- *2025.05 - 2025.09*, Tencent, Beijing (GMV+2.03%).
+- *2024.12 - 2025.04*, Xiaomi, Nanjing.
+
+# 🧠 Skills
+- **Programming:** Python (PyTorch/TensorFlow), Java, C/C++, SQL...
+- **Algorithms:** Transformer, Graph Neural Networks, Two-Tower Model, LLM Fine-tuning, Deep RL...
+- **Tools:** Git, Docker, Linux, LaTeX, Photoshop, Premiere Pro...
+- **Languages:** Chinese, English
+
+# 🏋️ Hobbies
+- Basketball(NBA/CBA), Gaming(Hearthstone/Steam Games), Fitness, Movies.

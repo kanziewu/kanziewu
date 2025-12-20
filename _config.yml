@@ -9,7 +9,8 @@
 title                    : "Kanzie Wu"
 description              : "kanziewu's profile."
 repository               : "kanziewu.github.io"
-google_scholar_stats_use_cdn : true
+#google_scholar_stats_use_cdn : true
+google_scholar_stats_use_cdn : false
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -23,11 +24,11 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Kanzie Wu"
   avatar           : "images/1.jpg"
-  bio              : "Lorem ipsum College"
+  bio              : "Southeast University"
   location         : "Nanjing, China"
-  employer         : "Southeast University"
+  employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
+  googlescholar    : "https://scholar.google.com/citations?user=3pvr1pIAAAAJ"
   email            : "wukangyu2025@@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -37,7 +38,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "kanziewu"    # e.g., "github username"
   google_plus      :
   keybase          :
   instagram        :
@@ -45,13 +46,13 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
+  orcid            : "https://orcid.org/0009-0009-4769-4832"    # e.g., "https://orcid.org/xxxx"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
+  steam            : "yilingsama666"
   tumblr           :
-  twitter          : "122121"
+  twitter          :
   vine             :
   weibo            :
   xing             :
